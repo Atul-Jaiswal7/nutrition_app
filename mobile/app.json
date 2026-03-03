@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Smart Nutrition",
+    "slug": "smart-nutrition",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFDF7"
+      }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
