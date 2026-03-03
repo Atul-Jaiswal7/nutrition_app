@@ -1,7 +1,5 @@
 # AI-Based Smart Nutrition & Food Analysis Mobile App
 
-## Project Overview
-This repository contains a starter implementation for a 1-year Minor + Major project that detects food from images, estimates nutrition, and provides basic health recommendations.
 
 ## Tech Stack
 - Mobile: React Native (Expo), TypeScript, React Navigation, Zustand
